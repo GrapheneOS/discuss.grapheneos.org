@@ -38,7 +38,7 @@
         "flarum/suspend": "*",
         "flarum/tags": "*",
         "fof/anti-spam": "*",
-        "fof/disposable-emails": "^2.0.0-beta.1",
+        "fof/disposable-emails": "*",
         "fof/filter": "^2.0.0-beta.1",
         "fof/moderator-notes": "*",
         "fof/moderator-warnings": "*",
