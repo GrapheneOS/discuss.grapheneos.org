@@ -11,6 +11,10 @@
     'strict' => false,
     'engine' => 'InnoDB',
     'prefix_indexes' => true,
+    // only limit web requests, not migrations, the scheduler or the queue
+    'options' => PHP_SAPI === 'fpm-fcgi' ? [
+      Pdo\Mysql::ATTR_INIT_COMMAND => 'SET SESSION max_statement_time=10',
+    ] : [],
   ],
   'url' => 'https://discuss.grapheneos.org',
   'paths' => [
